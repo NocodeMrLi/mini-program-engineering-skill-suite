@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "stage": "routing-development",
+  "candidate_tag": "v3.8.0",
+  "candidate_commit": "435b43fed8638458c24f303f30a1cf23206f44aa",
+  "skill_behavior_sha256": "ceb8dcb607e20dd335cef54900650381c97e9867f417e97b0e0ded920f60d8da",
+  "evaluation_harness_sha256": "23af62b7dc59856ef99b98176dab21136832e58a8278407d47636282e19b1567",
+  "engine": "actual installed ZCodeCLI3.11.2-21/runtime0.16.5; fresh isolated current candidate evaluations",
+  "model": "glm-5.3-flash; weights revision unavailable",
+  "generated_at_utc": "2026-12-02T12:04:42Z",
+  "source_report_sha256": "4db0c2f5b6aa3535d641445af5b3288efc147958cb7c7e378b5d80c8ef835471",
+  "source_generated_at_utc": "2026-12-02T08:46:56Z",
+  "verdict": "PASS",
+  "case_count": 32,
+  "correct": 32,
+  "accuracy": 1.0,
+  "minimum": 0.9
+}

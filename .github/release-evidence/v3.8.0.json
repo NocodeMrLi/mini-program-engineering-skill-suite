@@ -1,0 +1,54 @@
+{
+  "candidate_commit": "435b43fed8638458c24f303f30a1cf23206f44aa",
+  "candidate_evaluation_harness_sha256": "23af62b7dc59856ef99b98176dab21136832e58a8278407d47636282e19b1567",
+  "candidate_skill_behavior_sha256": "ceb8dcb607e20dd335cef54900650381c97e9867f417e97b0e0ded920f60d8da",
+  "candidate_tag": "v3.8.0",
+  "engine": "actual installed ZCode CLI fresh sessions; all required stages executed in this candidate cycle",
+  "generated_at_utc": "2026-12-02T12:04:42Z",
+  "mode": "fresh",
+  "model": "core6glm-5.3-flash; finalTier4andtwoqualityreviewsglm-5.3; officialCodingPlan thinkingenabled/low32768; same roleprofiles botharms,0tools/SDKretries; weightsrevisionunavailable",
+  "schema_version": 2,
+  "signature": {
+    "algorithm": "rsa-sha256",
+    "key_id": "release-evaluation-2026-08-31",
+    "value": "HP4+5nrOKQWP1sOdc7okmYAILIeU7dEbd0olMykVKbht+oOG6/Ud6hywYlUUB93ncYRFIAtpsL3s+VQ5bMO4ju8vpQo/fPHezgokQSdbBklgKv+WYMpnSDquT9qq2Wihcr0Ife7g8iR3yZN7kaBX9yZ/aZr7wgpLPbhaEi6FuuNfDCDNPWJg3Rgy47CGcbI6AsgAmetaYPAdTFDzT3kTFCPux7Avo1DLpDjqV/JklEOMzKORaigEvST60Ax0FadqBBBwzWB0e/1GVqxAw7ZbxUTN4DhpEazc3TMBqqVfR54ssxJuon5NysFK5KKKdiieTrLeMa4DtesLTt9M5RDxDQyLfuqW75Uu4NNpNRRb0VLhvKmxZuz6huZCmKgEwy1Rehno/uOciaDe60cZ8VNELWaH9CcS4I0G7SCaQDbrr1zuETb00Oda2jkiR+NfrwShgh24se+2ohy2GdJXQzKuZ6FjGedf6Hx6G2hO5jG6SydkZZFEyRT4g66dLTXuHE6p"
+  },
+  "stages": {
+    "artifact-nondegradation": {
+      "artifact_path": "v3.8.0-artifact-nondegradation.json",
+      "artifact_sha256": "8f601777a729a4356b147177d2310875a20a4bb0c3a40ae603c719b496ff6761"
+    },
+    "behavior-development": {
+      "artifact_path": "v3.8.0-behavior-dev.json",
+      "artifact_sha256": "64fee6cc073e4128c229206d811ff100ec1ec14aced6d2fcd9875441c64f0601"
+    },
+    "behavior-held-out": {
+      "artifact_path": "v3.8.0-behavior-holdout.json",
+      "artifact_sha256": "3b6cfa5334de2da98205132577ccca86b46e7b0b87d7f0385ec203f3d320899f"
+    },
+    "final-signature": {
+      "artifact_path": "v3.8.0-final-signature.json",
+      "artifact_sha256": "4756efb6265ff7ede209ee555d6442256d18a5fc3ba27175d2fb8905bd14799a"
+    },
+    "independent-judgment": {
+      "artifact_path": "v3.8.0-independent-judgment.json",
+      "artifact_sha256": "960568150edaacf95a5b1e154cc532bbdc61800daca1eab918e75c0e56724a28"
+    },
+    "methodology-development": {
+      "artifact_path": "v3.8.0-methodology-dev.json",
+      "artifact_sha256": "c1a1a11d9b8b6c413ec415b096b495e8d3c308cb7f0e8ab2d5a80066dc4eae17"
+    },
+    "methodology-held-out": {
+      "artifact_path": "v3.8.0-methodology-holdout.json",
+      "artifact_sha256": "3ccb703642a327b3affeddbf5adecd47b46c337698486c38543d816a5459f5e3"
+    },
+    "routing-development": {
+      "artifact_path": "v3.8.0-routing-dev.json",
+      "artifact_sha256": "0ac4e64173c1dddfd595a693b3ad4a226a704e20e195af6c7326570667c274e7"
+    },
+    "routing-held-out": {
+      "artifact_path": "v3.8.0-routing-holdout.json",
+      "artifact_sha256": "181f599e9ce3cc4499e202d98450860ae6806d8d130c30b004c1b790f371cad8"
+    }
+  }
+}

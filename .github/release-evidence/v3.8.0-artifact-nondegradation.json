@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "stage": "artifact-nondegradation",
+  "candidate_tag": "v3.8.0",
+  "candidate_commit": "435b43fed8638458c24f303f30a1cf23206f44aa",
+  "skill_behavior_sha256": "ceb8dcb607e20dd335cef54900650381c97e9867f417e97b0e0ded920f60d8da",
+  "evaluation_harness_sha256": "23af62b7dc59856ef99b98176dab21136832e58a8278407d47636282e19b1567",
+  "engine": "actual installed ZCodeCLI3.11.2-21/runtime0.16.5; fresh isolated current candidate evaluations",
+  "model": "glm-5.3; weights revision unavailable",
+  "generated_at_utc": "2026-12-02T12:04:42Z",
+  "source_report_sha256": "c395d9625f1715148db1d2f7e362a0dbc9f0801167e3465ad98ac0170d5f88dc",
+  "source_generated_at_utc": "2026-12-02T12:02:20Z",
+  "verdict": "PASS",
+  "case_count": 2,
+  "run_count": 8,
+  "minimum_runs_per_arm": 2,
+  "minimum_case_count": 2,
+  "mean_target_gain": 3.75,
+  "minimum_mean_target_gain": 1.0,
+  "critical_error_count": 0,
+  "critical_regression_count": 0,
+  "problems": []
+}
