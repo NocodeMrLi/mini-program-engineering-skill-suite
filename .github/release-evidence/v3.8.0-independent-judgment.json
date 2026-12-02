@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "stage": "independent-judgment",
+  "candidate_tag": "v3.8.0",
+  "candidate_commit": "435b43fed8638458c24f303f30a1cf23206f44aa",
+  "skill_behavior_sha256": "ceb8dcb607e20dd335cef54900650381c97e9867f417e97b0e0ded920f60d8da",
+  "evaluation_harness_sha256": "23af62b7dc59856ef99b98176dab21136832e58a8278407d47636282e19b1567",
+  "engine": "actual installed ZCodeCLI3.11.2-21/runtime0.16.5; fresh isolated current candidate evaluations",
+  "model": "glm-5.3; weights revision unavailable",
+  "generated_at_utc": "2026-12-02T12:04:42Z",
+  "source_report_sha256": "ae687d954e38806e2a4826835e73c2c33e3d32f0398e39353e8656974b0397d4",
+  "source_generated_at_utc": "2026-12-02T12:04:27Z",
+  "verdict": "PASS"
+}
