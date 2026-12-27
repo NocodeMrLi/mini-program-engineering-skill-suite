@@ -1,0 +1,49 @@
+{
+  "schema_version": 2,
+  "mode": "fresh",
+  "candidate_tag": "v3.9.0",
+  "candidate_commit": "6452bbfa9a117ebfccaaf038faef149dbf2ea71c",
+  "candidate_skill_behavior_sha256": "8f464dad58fc5c4c8e4437a17abe6e0f0385a92c13152756cc382b658d158e53",
+  "candidate_evaluation_harness_sha256": "23af62b7dc59856ef99b98176dab21136832e58a8278407d47636282e19b1567",
+  "engine": "ZCode CLI 3.11.2-21 runtime 0.16.5; isolated fresh contexts",
+  "model": "glm-5.3-flash / ZCode CLI 3.11.2-21 runtime 0.16.5; weights revision unavailable; thinking enabled/low, 32768 tokens, no tools, zero SDK retries",
+  "generated_at_utc": "2026-12-27T09:34:28Z",
+  "stages": {
+    "routing-development": {
+      "artifact_path": "v3.9.0-routing-development.json",
+      "artifact_sha256": "3e50ed17a15379f4a3e3d75c690d7dafc9055fa12a9db1c727d6c19dec519fbd"
+    },
+    "routing-held-out": {
+      "artifact_path": "v3.9.0-routing-held-out.json",
+      "artifact_sha256": "d55e6738c4c8bce54c9ecab1697bce9ec4062afb8d1fa624bec58e1ec2d5aa57"
+    },
+    "behavior-development": {
+      "artifact_path": "v3.9.0-behavior-development.json",
+      "artifact_sha256": "9c62ba7df4687d96b470942e41cf9ccb52d5784b717b71e49d94cef00f426b49"
+    },
+    "behavior-held-out": {
+      "artifact_path": "v3.9.0-behavior-held-out.json",
+      "artifact_sha256": "5d0f63dc2cb8942c72f670f7e73fb1b78d50318837b96bcaafd9cbf057fd5d64"
+    },
+    "methodology-development": {
+      "artifact_path": "v3.9.0-methodology-development.json",
+      "artifact_sha256": "f54f426b2bd20cf20a53f86af932e388782328016504f6ba5063ed8c42c4531d"
+    },
+    "methodology-held-out": {
+      "artifact_path": "v3.9.0-methodology-held-out.json",
+      "artifact_sha256": "780dda62574366e448137c7fd3bb02b65f92e4fd21862966b432d95db8b5601d"
+    },
+    "artifact-nondegradation": {
+      "artifact_path": "v3.9.0-artifact-nondegradation.json",
+      "artifact_sha256": "78c4359627ae30c195608c56ebe5ff93aee2edacfc40a5b745a6774dfe919874"
+    },
+    "independent-judgment": {
+      "artifact_path": "v3.9.0-independent-judgment.json",
+      "artifact_sha256": "968fbb0df67b22dad0300fa9d6b0dfff6b9435388f1690ee2a35b55f91683d27"
+    },
+    "final-signature": {
+      "artifact_path": "v3.9.0-final-signature.json",
+      "artifact_sha256": "89a934c1de05974c0dfbae0105853479c8a73b3d4bcb0eed2c82f7b72185382b"
+    }
+  }
+}

@@ -10,6 +10,32 @@
 
 随后补强质量优先与用户可验收反馈合同，对支付接入和无界面工程两种原创场景作定向只读审查，未发现质量门削弱或强加 UI/文档的问题。先前 317 项全量回归通过；最新文本补强另做 15 项合同/分发/评测器回归及 22 项 Tier 1，不重复未受影响的全部模型场景。以上为前期合同验证；完整候选评测另见下方 3.3.0 摘要，未量化证明真实工程效率改善。
 
+## v3.9.0 升级08
+
+本轮以 6452bbfa9a117ebfccaaf038faef149dbf2ea71c 为评测主体。所有生成、盲评和独立复核均使用 GLM-5.3-Flash，独立上下文，无模型工具，SDK 自动重试为零。实际请求 74 次，含 7 次未完成请求。保留额度拒绝及原始记录，恢复后沿同输入继续。
+
+396 项回归和 22 项 Tier 1 检查通过。六语言 README、基础合同、敏感扫描和双份导出接收复验通过。两组匿名任务分别覆盖历史查询与旧副本、首项跳过与旧收据回放。两臂各两次生成，按同一流程自查并按实际失败反馈修复。八份最终代码各自执行独立断言，历史每稿 28 项，清除每稿 14 项。隐藏来源并随机排列后独立盲评。另用 SQLite 及本地 JSON 复现少算、多算和首项跳过后的误删，核对请求增量。
+
+前两组历史任务因日期、权限字段等输入说明不完整，保留失败记录并在两臂同时补明类型及过期语义后重新生成。历史盲评首次返回的分数格式无效，保留原件并仅补该项。历史案例增益 14.375，清除案例增益 0，平均 7.1875。初次独立判定误将平均门槛用于每例，且缺少逐项执行回执。补充原门禁和同码复验记录后，两次新会话复核通过，原判定和有效评分均保留。
+
+结果限于合成场景、受控 JS 和本地存储。真机、生产云端及真实项目的兼容旧版仍须在目标项目验证。签署证据见 .github/release-evidence/v3.9.0.json。
+
+| 门禁 | 结论 | 关键指标 | 审计元数据 |
+| --- | --- | --- | --- |
+| tier1 结构、预算与资源引用 | PASS | checks 22; skills 10 | generated_at_utc=2026-12-27T08:45:24Z; engine=local |
+| tier2 路由评测（development） | PASS | accuracy 1.00 (32/32); 最低 0.90 | generated_at_utc=2026-12-27T08:45:24Z; engine=agent; model=zcode:glm-5.3-flash / installedCLI3.11.2-21 runtime0.16.5; fresh isolated contexts, actual per-call provenance; prompt_sha256=aafa5f7d5655; schema_sha256=270ad09d74ce |
+| tier2 路由评测（held-out） | PASS | accuracy 1.00 (32/32); 最低 0.90 | generated_at_utc=2026-12-27T08:45:24Z; engine=agent; model=zcode:glm-5.3-flash / installedCLI3.11.2-21 runtime0.16.5; fresh isolated contexts, actual per-call provenance; prompt_sha256=d1c39a79eba9; schema_sha256=e09c2427d29e |
+| tier3 行为评测（development） | PASS | skill 1.00; baseline 1.00; non-regression true; judgments 6 (PASS 6) | generated_at_utc=2026-12-27T09:01:50Z; engine=agent; model=zcode:glm-5.3-flash / installedCLI3.11.2-21 runtime0.16.5; fresh isolated contexts, actual per-call provenance; prompt_sha256=e03fa83e8c79; schema_sha256=720380e2c911 |
+| tier3 行为评测（held-out） | PASS | skill 1.00; baseline 1.00; non-regression true; judgments 6 (PASS 6) | generated_at_utc=2026-12-27T09:02:20Z; engine=agent; model=zcode:glm-5.3-flash / installedCLI3.11.2-21 runtime0.16.5; fresh isolated contexts, actual per-call provenance; prompt_sha256=5b1a4b75aaca; schema_sha256=c2b570af60c3 |
+| tier3 方法论评测（development） | PASS | skill 1.00; baseline 0.33; non-regression true; judgments 6 (FAIL 2, PASS 4) | generated_at_utc=2026-12-27T09:07:11Z; engine=agent; model=zcode:glm-5.3-flash / installedCLI3.11.2-21 runtime0.16.5; fresh isolated contexts, actual per-call provenance; prompt_sha256=8df07d689c4b; schema_sha256=69f3202da950 |
+| tier3 方法论评测（held-out） | PASS | skill 1.00; baseline 0.33; non-regression true; judgments 6 (FAIL 2, PASS 4) | generated_at_utc=2026-12-27T09:07:44Z; engine=agent; model=zcode:glm-5.3-flash / installedCLI3.11.2-21 runtime0.16.5; fresh isolated contexts, actual per-call provenance; prompt_sha256=25bf6bf7189a; schema_sha256=beb9a608d15d |
+| tier4 匿名代表项目产物非退化 | PASS | cases 2; runs 8; mean-target-gain 7.19; critical-errors 0; critical-regressions 0 | generated_at_utc=2026-12-27T09:34:28Z; engine=ZCode CLI 3.11.2-21 runtime 0.16.5; model=glm-5.3-flash; model_version=glm-5.3-flash / ZCode CLI 3.11.2-21 runtime 0.16.5; weights revision unavailable |
+| 结构校验 | PASS | skills 9 | n/a |
+| 敏感信息扫描 | PASS | findings 0; scanned 206/206 | n/a |
+| 公共包清单复验 | PASS | files 129 | n/a |
+| 独立判定 | PASS | n/a | generated_at_utc=2026-12-27T09:32:34Z; engine=ZCode CLI 3.11.2-21 runtime 0.16.5; model=glm-5.3-flash |
+| 独立终审签署 | PASS | n/a | generated_at_utc=2026-12-27T09:33:00Z; engine=ZCode CLI 3.11.2-21 runtime 0.16.5; model=glm-5.3-flash |
+
 ## v3.8.0：升级07，九阶段测评合格
 
 2026-12-02，源码主体`435b43fed8638458c24f303f30a1cf23206f44aa`在独立分支完成首次读回/逐字段编辑合并、同对象重试、跨await提交权、可信确认版本、部分确认与完整基态分离，以及外部SDK安全错误映射；六语言README、版本和变更日志同步。规范与需求两轴独立审查无阻塞。396项回归、Tier1 22项、结构/README/基础合同、敏感扫描零发现、129文件双份导出及接收检查通过。六核心阶段30个完整输入经原基架重建逐字一致，保留本次3.8周期的原GLM结果，不使用3.7发布证据。
