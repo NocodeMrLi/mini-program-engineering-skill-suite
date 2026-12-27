@@ -8,6 +8,11 @@
   "mode": "fresh",
   "model": "glm-5.3-flash / ZCode CLI 3.11.2-21 runtime 0.16.5; weights revision unavailable; thinking enabled/low, 32768 tokens, no tools, zero SDK retries",
   "schema_version": 2,
+  "signature": {
+    "algorithm": "rsa-sha256",
+    "key_id": "release-evaluation-2026-08-31",
+    "value": "VWDNkqBAGy7Rk2j7je1H1tAB5k/VdNnbHBhfaceKGGMBion4zqc6z+IrodHrz+f+bIwF5Yi8Fze5mubev/vlGwFI+MTMFLhR4kEYcqMAkItMBe/B77MPX3jZZkVwnfzDSD0u/1mrSWyMJ6r2PLBCukisJA8bxmUErUmDipNRi9S9anvwK7i29I+LvbE/u2+jwW/qD7Fa4CpxOdOmkUPY79FYUpMgkMYeJElO8gX41vwuB80906/TzhOKbC9pEycW4MJSX8I228gKblCz59VK8hKRZaO45tdSD19YBfFKfxy5fw/gmi0jUFPRI1KjGly98+XF4Rft34/NVp3PZ3dtk8Nr27J0L5NuhLcMZ83dt9GLbwg6JOM8EtK+W/1Fo3JN8MeAcgXDrxuBXoe+TT56KdZv2OmsD+2SewP5rgk8XRHauKXXYCjdxMYSCg9Hcn8ezVo3JQAC1UGKIxKoCfnA6scdAOrVG6kqARdLCC7HoWKNILpopLmMKeVjMsnUQlh5"
+  },
   "stages": {
     "artifact-nondegradation": {
       "artifact_path": "v3.9.0-artifact-nondegradation.json",
