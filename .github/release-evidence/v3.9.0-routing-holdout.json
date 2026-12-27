@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "stage": "routing-held-out",
+  "candidate_tag": "v3.9.0",
+  "candidate_commit": "6452bbfa9a117ebfccaaf038faef149dbf2ea71c",
+  "skill_behavior_sha256": "8f464dad58fc5c4c8e4437a17abe6e0f0385a92c13152756cc382b658d158e53",
+  "evaluation_harness_sha256": "23af62b7dc59856ef99b98176dab21136832e58a8278407d47636282e19b1567",
+  "engine": "ZCode CLI 3.11.2-21 runtime 0.16.5",
+  "model": "glm-5.3-flash / ZCode CLI 3.11.2-21 runtime 0.16.5; weights revision unavailable",
+  "generated_at_utc": "2026-12-27T09:34:28Z",
+  "source_report_sha256": "d3f0064a78ef626ec9771eb74d79db749018e09a75bc5ccb968acb0753276584",
+  "source_generated_at_utc": "2026-12-27T08:45:24Z",
+  "verdict": "PASS",
+  "case_count": 32,
+  "correct": 32,
+  "accuracy": 1.0,
+  "minimum": 0.9
+}
